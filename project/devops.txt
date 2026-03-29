@@ -1,0 +1,68 @@
+# DEVOPS NOTES
+
+## Introduction to DevOps
+
+DevOps is a combination of two words: Development (Dev) and Operations (Ops).
+It is a set of practices that helps in automating and improving the process of software development and delivery.
+
+The main goal of DevOps is to reduce the time between writing code and delivering it to users while maintaining high quality.
+
+---
+
+## Key Objectives of DevOps
+
+* Faster software delivery
+* Continuous integration and deployment
+* Improved collaboration between teams
+* Automation of repetitive tasks
+* High reliability and scalability
+
+---
+
+## DevOps Lifecycle
+
+The DevOps lifecycle consists of the following stages:
+
+1. Planning – Defining project requirements
+2. Development – Writing code
+3. Building – Compiling the code
+4. Testing – Checking for errors
+5. Release – Preparing for deployment
+6. Deployment – Delivering the application
+7. Operations – Maintaining the system
+8. Monitoring – Tracking performance
+
+---
+
+## Important DevOps Tools
+
+* Git – Version control system
+* Docker – Containerization tool
+* Jenkins – Continuous Integration tool
+* Kubernetes – Container orchestration
+* Ansible – Configuration management
+
+---
+
+## Advantages of DevOps
+
+* Faster delivery of features
+* Improved quality of software
+* Reduced failures and quick recovery
+* Better teamwork and communication
+* Continuous feedback and improvement
+
+---
+
+## DevOps in Real Life
+
+In real-world projects, DevOps helps companies like Amazon, Netflix, and Google deliver updates quickly and efficiently without downtime.
+
+---
+
+## Conclusion
+
+DevOps is an essential practice in modern software development. It helps organizations deliver better software faster with improved collaboration and automation.
+
+---
+
